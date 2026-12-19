@@ -1,0 +1,88 @@
+:root {
+  --matcha-dark: #234720;
+  --matcha-primary: #3b6e35;
+  --matcha-light: #e4f0e1;
+  --matcha-soft: #edf5ea;
+  --cream-bg: #fafbf7;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--cream-bg);
+  color: #2c3e2d;
+}
+
+.bg-matcha {
+  background-color: var(--matcha-dark) !important;
+}
+
+.bg-matcha-light {
+  background-color: var(--matcha-light) !important;
+}
+
+.bg-matcha-soft {
+  background-color: var(--matcha-soft) !important;
+}
+
+.bg-cream {
+  background-color: var(--cream-bg) !important;
+}
+
+.text-matcha {
+  color: var(--matcha-primary) !important;
+}
+
+.text-matcha-dark {
+  color: var(--matcha-dark) !important;
+}
+
+.nav-link:hover {
+  text-decoration: underline;
+  opacity: 0.9;
+}
+
+.btn-matcha {
+  background-color: var(--matcha-primary);
+  color: #ffffff;
+  border: none;
+  transition: background-color 0.25s ease, transform 0.2s ease;
+}
+
+.btn-matcha:hover {
+  background-color: var(--matcha-dark);
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+
+/* Hero Section */
+.hero-section {
+  min-height: 85vh;
+  background: linear-gradient(135deg, rgba(35, 71, 32, 0.82), rgba(59, 110, 53, 0.72)),
+              url('https://images.unsplash.com/photo-1536256263959-770b48d82b0a?auto=format&fit=crop&w=1400&q=80') center/cover no-repeat;
+}
+
+.hero-desc {
+  max-width: 640px;
+  line-height: 1.7;
+}
+
+/* Product Cards */
+.product-card {
+  border-radius: 1rem;
+  overflow: hidden;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 24px rgba(35, 71, 32, 0.12) !important;
+}
+
+.product-img {
+  height: 210px;
+  object-fit: cover;
+}

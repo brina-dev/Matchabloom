@@ -1,0 +1,56 @@
+// Matcha Bloom - Google Apps Script (Code.gs)
+// Simpan file ini di folder proyek VS Code sebagai cadangan,
+// lalu salin isinya ke Google Sheets > Extensions > Apps Script.
+// Sebelum Deploy sebagai Web App, jalankan fungsi saveSpreadsheetId() satu kali.
+
+const TARGET_SHEET_NAME = 'Sheet1';
+const PROP_KEY_ID = 'spreadsheet_id';
+
+function saveSpreadsheetId() {
+  const ss = SpreadsheetApp.getActiveSpreadsheet();
+  PropertiesService.getScriptProperties().setProperty(PROP_KEY_ID, ss.getId());
+}
+
+function doPost(e) {
+  const scriptLock = LockService.getScriptLock();
+  if (!scriptLock.tryLock(10000)) {
+    return buildJsonResponse({ status: 'error', message: 'Server busy, please try again.' });
+  }
+
+  try {
+    const fileId = PropertiesService.getScriptProperties().getProperty(PROP_KEY_ID);
+    const workbook = SpreadsheetApp.openById(fileId);
+    const worksheet = workbook.getSheetByName(TARGET_SHEET_NAME);
+
+    if (!worksheet) {
+      return buildJsonResponse({ status: 'error', message: 'Sheet not found: ' + TARGET_SHEET_NAME });
+    }
+
+    const totalCols = worksheet.getLastColumn();
+    const headerRow = worksheet.getRange(1, 1, 1, totalCols).getValues()[0];
+    const params = (e && e.parameter) ? e.parameter : {};
+
+    const rowValues = headerRow.map(function (colName) {
+      const key = String(colName).trim();
+      if (key === 'timestamp') {
+        return new Date();
+      }
+      return params[key] !== undefined ? params[key] : '';
+    });
+
+    const insertRowIndex = worksheet.getLastRow() + 1;
+    worksheet.getRange(insertRowIndex, 1, 1, rowValues.length).setValues([rowValues]);
+
+    return buildJsonResponse({ status: 'success', row: insertRowIndex });
+  } catch (err) {
+    return buildJsonResponse({ status: 'error', message: String(err) });
+  } finally {
+    scriptLock.releaseLock();
+  }
+}
+
+function buildJsonResponse(payload) {
+  return ContentService
+    .createTextOutput(JSON.stringify(payload))
+    .setMimeType(ContentService.MimeType.JSON);
+}

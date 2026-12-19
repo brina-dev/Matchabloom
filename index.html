@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Matcha Bloom - Artisanal Japanese Matcha Store</title>
+  <!-- Bootstrap 5.3 CSS CDN (No JavaScript Required) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <!-- Custom Matcha Theme CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header class="bg-matcha sticky-top shadow-sm">
+    <div class="container py-3 d-flex flex-wrap justify-content-between align-items-center gap-2">
+      <a class="text-white text-decoration-none fs-4 fw-bold d-flex align-items-center gap-2" href="#home">
+        <i class="bi bi-cup-hot-fill"></i> Matcha Bloom
+      </a>
+      <nav>
+        <ul class="nav gap-2 gap-md-3">
+          <li class="nav-item"><a class="nav-link text-white fw-semibold px-2 py-1" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link text-white fw-semibold px-2 py-1" href="#products">Products</a></li>
+          <li class="nav-item"><a class="nav-link text-white fw-semibold px-2 py-1" href="#order">Order Form</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 1. Home Page  -->
+  <section id="home" class="hero-section d-flex align-items-center text-white text-center">
+    <div class="container py-5">
+      <span class="badge bg-matcha-light text-matcha-dark px-3 py-2 rounded-pill mb-3 fw-semibold">
+        100% Authentic Uji Matcha
+      </span>
+      <h1 class="display-3 fw-bold mb-3">Matcha Bloom</h1>
+      <p class="lead fst-italic mb-3">Pure Uji Matcha for Calm Everyday Moments</p>
+      <p class="mx-auto mb-4 hero-desc">
+        We craft ceremonial-grade Uji matcha powder, creamy bottled matcha lattes, and delicate
+        matcha desserts made fresh daily using carefully selected first-harvest green tea leaves.
+      </p>
+      <div class="d-flex justify-content-center gap-3 flex-wrap">
+        <a href="#products" class="btn btn-light btn-lg rounded-pill px-4 fw-semibold text-matcha-dark">
+          Explore Matcha
+        </a>
+        <a href="#order" class="btn btn-outline-light btn-lg rounded-pill px-4 fw-semibold">
+          Order Now
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Store Highlights -->
+  <section class="py-5 bg-white border-bottom">
+    <div class="container">
+      <div class="row text-center g-4">
+        <div class="col-md-4">
+          <i class="bi bi-leaf-fill fs-1 text-matcha"></i>
+          <h5 class="fw-bold mt-2">First-Harvest Leaves</h5>
+          <p class="text-muted small mb-0">Stone-ground from young shade-grown leaves for a smooth, rich umami taste with minimal bitterness.</p>
+        </div>
+        <div class="col-md-4">
+          <i class="bi bi-heart-fill fs-1 text-matcha"></i>
+          <h5 class="fw-bold mt-2">Freshly Crafted</h5>
+          <p class="text-muted small mb-0">Every drink and dessert is freshly prepared to order using premium ingredients and zero preservatives.</p>
+        </div>
+        <div class="col-md-4">
+          <i class="bi bi-truck fs-1 text-matcha"></i>
+          <h5 class="fw-bold mt-2">Fast &amp; Safe Delivery</h5>
+          <p class="text-muted small mb-0">Carefully packed to preserve peak aroma, vibrant color, and freshness straight to your doorstep.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Product Page  -->
+  <section id="products" class="py-5 bg-cream">
+    <div class="container py-3">
+      <div class="text-center mb-5">
+        <h2 class="fw-bold text-matcha-dark">Our Matcha Products</h2>
+        <p class="text-muted">Choose your favorite artisanal matcha treats for a calm, refreshing day.</p>
+      </div>
+
+      <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4">
+        <!-- Product 1 -->
+        <div class="col">
+          <div class="card h-100 border-0 shadow-sm product-card">
+            <img src="https://images.unsplash.com/photo-1582793988951-9aed5509eb97?auto=format&fit=crop&w=600&q=80"
+                 class="card-img-top product-img" alt="Ceremonial Uji Matcha Powder">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title fw-bold text-matcha-dark">Ceremonial Uji Matcha</h5>
+              <p class="fw-bold text-matcha fs-5 mb-2">Rp 145.000</p>
+              <p class="card-text text-muted small flex-grow-1">
+                30g authentic ceremonial-grade matcha powder from Uji, Japan with a vibrant green hue and smooth umami aroma.
+              </p>
+              <a href="#order" class="btn btn-matcha w-100 rounded-pill mt-2">
+                Order This Product
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="col">
+          <div class="card h-100 border-0 shadow-sm product-card">
+            <img src="https://images.unsplash.com/photo-1515823064-d6e0c04616a7?auto=format&fit=crop&w=600&q=80"
+                 class="card-img-top product-img" alt="Creamy Matcha Latte Bottle">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title fw-bold text-matcha-dark">Creamy Matcha Latte</h5>
+              <p class="fw-bold text-matcha fs-5 mb-2">Rp 38.000</p>
+              <p class="card-text text-muted small flex-grow-1">
+                A velvety blend of premium whisked matcha and fresh creamy milk in a chilled 250ml bottle, lightly sweetened.
+              </p>
+              <a href="#order" class="btn btn-matcha w-100 rounded-pill mt-2">
+                Order This Product
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="col">
+          <div class="card h-100 border-0 shadow-sm product-card">
+            <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=600&q=80"
+                 class="card-img-top product-img" alt="Matcha Tiramisu Box">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title fw-bold text-matcha-dark">Matcha Tiramisu Box</h5>
+              <p class="fw-bold text-matcha fs-5 mb-2">Rp 65.000</p>
+              <p class="card-text text-muted small flex-grow-1">
+                Soft layered dessert box with rich mascarpone cream, matcha-soaked ladyfingers, and a dusting of Uji matcha.
+              </p>
+              <a href="#order" class="btn btn-matcha w-100 rounded-pill mt-2">
+                Order This Product
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 4 -->
+        <div class="col">
+          <div class="card h-100 border-0 shadow-sm product-card">
+            <img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&w=600&q=80"
+                 class="card-img-top product-img" alt="Matcha Soft Cookies">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title fw-bold text-matcha-dark">Matcha Soft Cookies</h5>
+              <p class="fw-bold text-matcha fs-5 mb-2">Rp 55.000</p>
+              <p class="card-text text-muted small flex-grow-1">
+                Box of 4 chewy soft-baked matcha cookies filled with melting white chocolate chunks and crisp golden edges.
+              </p>
+              <a href="#order" class="btn btn-matcha w-100 rounded-pill mt-2">
+                Order This Product
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Order Form Page -->
+  <section id="order" class="py-5 bg-matcha-soft">
+    <div class="container py-3">
+      <div class="row justify-content-center">
+        <div class="col-lg-7">
+          <div class="card border-0 shadow rounded-4 p-4 p-md-5">
+            <div class="text-center mb-4">
+              <h2 class="fw-bold text-matcha-dark">Order Form</h2>
+              <p class="text-muted mb-0">Fill out your order details below. Your order will be automatically saved to our Google Sheets database.</p>
+            </div>
+
+            <!-- REPLACE action="..." WITH YOUR GOOGLE APPS SCRIPT WEB APP URL -->
+            <form action="https://script.google.com/macros/s/AKfycbz7doYwKcZUB4_TW4IYZaW_cZGbiJ8AZ2Cim0MciiN4kx5IQ6f6sJx83IgrS4Q-DMBZww/exec" method="POST">
+              <div class="mb-3">
+                <label for="name" class="form-label fw-semibold">Full Name</label>
+                <input type="text" class="form-control" id="name" name="name" placeholder="e.g., Sabrina Zahrani Putri" required>
+              </div>
+
+                <div class="col-md-6">
+                  <label for="phone" class="form-label fw-semibold">Phone / WhatsApp Number</label>
+                  <input type="tel" class="form-control" id="phone" name="phone" placeholder="0812xxxxxxxx" required>
+                </div>
+              </div>
+
+              <div class="row g-3 mb-3">
+                <div class="col-md-8">
+                  <label for="product" class="form-label fw-semibold">Select Matcha Product</label>
+                  <select class="form-select" id="product" name="product" required>
+                    <option value="">-- Choose a Product --</option>
+                    <option value="Ceremonial Uji Matcha (Rp 145.000)">Ceremonial Uji Matcha (Rp 145.000)</option>
+                    <option value="Creamy Matcha Latte (Rp 38.000)">Creamy Matcha Latte (Rp 38.000)</option>
+                    <option value="Matcha Tiramisu Box (Rp 65.000)">Matcha Tiramisu Box (Rp 65.000)</option>
+                    <option value="Matcha Soft Cookies (Rp 55.000)">Matcha Soft Cookies (Rp 55.000)</option>
+                  </select>
+                </div>
+                <div class="col-md-4">
+                  <label for="quantity" class="form-label fw-semibold">Quantity</label>
+                  <input type="number" class="form-control" id="quantity" name="quantity" min="1" value="1" required>
+                </div>
+              </div>
+
+              <button type="submit" class="btn btn-matcha btn-lg w-100 rounded-pill fw-semibold">
+                Submit Order
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-matcha text-white text-center py-4">
+    <div class="container">
+      <p class="mb-1 fw-semibold">Matcha Bloom — Pure Uji Matcha for Calm Everyday Moments</p>
+      <p class="small mb-0 opacity-75">&copy; 2026 Matcha Bloom. &amp; Google Sheets.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
